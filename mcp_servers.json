@@ -7,6 +7,10 @@
       "ddg-search": {
         "command": "uvx",
         "args": ["duckduckgo-mcp-server"]
+      },
+      "coffeekat-debates": {
+        "command": "uv",
+        "args": ["run", "python", "scripts/coffeekat_debates_mcp.py"]
       }
     }
 }
