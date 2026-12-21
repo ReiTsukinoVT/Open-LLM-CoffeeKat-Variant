@@ -76,3 +76,6 @@ private/
 mcp_servers.json
 
 .vscode/
+# CoffeeKat pre-stream debates briefing (local, refreshed per stream)
+data/debates_brief.json
+

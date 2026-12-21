@@ -1,0 +1,51 @@
+{
+  "updated": "2026-12-21",
+  "notes": "Copy this file to data/debates_brief.json (or point COFFEEKAT_DEBATES_BRIEF_PATH at it) and refresh the entries before a stream. CoffeeKat reads it first before trying live sources. Each entry needs a topic (gaming, piracy, anime, or manga) and a title. summary, viewpoints, tags, and coffeekat_angle are optional. Keep it link-free and never include piracy sites.",
+  "debates": [
+    {
+      "topic": "gaming",
+      "title": "Are eighty dollar games worth it?",
+      "summary": "Another round of premium price tags has chat arguing over whether big releases earn the price or whether waiting for a sale is the smarter play.",
+      "viewpoints": [
+        {"side": "Worth it", "take": "Hundreds of hours of play can make a premium price cheaper per hour than a movie ticket."},
+        {"side": "Not worth it", "take": "Prices keep climbing while launches still ship buggy, so patience and sales win."}
+      ],
+      "tags": ["price", "eighty dollar games", "value"],
+      "coffeekat_angle": "Compare it to coffee prices: everyone complains, everyone still buys the good stuff."
+    },
+    {
+      "topic": "piracy",
+      "title": "Buying is not owning: delisted games and preservation",
+      "summary": "Storefront delistings and server shutdowns have reignited the argument over whether digital buyers own their games, and whether preserving dead games is piracy or saving history.",
+      "viewpoints": [
+        {"side": "Preservation camp", "take": "If a publisher abandons a game, fans keeping it playable is protecting culture that would otherwise vanish."},
+        {"side": "Rights holder camp", "take": "Copyright still applies, and official re-releases and preservation programs are the legitimate path."},
+        {"side": "Regional nuance", "take": "Some communities, including outspoken voices in Japan, lean harder on respecting creators and official channels, while others focus on consumer ownership."}
+      ],
+      "tags": ["preservation", "digital ownership", "drm", "delisting", "copyright"],
+      "coffeekat_angle": "Discuss the debate and the viewpoints with nuance. Never name sites or explain how to pirate anything."
+    },
+    {
+      "topic": "anime",
+      "title": "Sub versus dub, the eternal showdown",
+      "summary": "A new seasonal hit with a praised dub has fans arguing again over whether subtitles or dubs are the true way to watch.",
+      "viewpoints": [
+        {"side": "Sub fans", "take": "The original voices and performances are what the creators intended."},
+        {"side": "Dub fans", "take": "Modern dubs are excellent, and watching without reading lets you enjoy the animation."}
+      ],
+      "tags": ["sub vs dub", "seasonal anime"],
+      "coffeekat_angle": "Offer a third option: watch both, twice, with coffee."
+    },
+    {
+      "topic": "manga",
+      "title": "Manga pacing versus the anime adaptation",
+      "summary": "Readers and anime-only viewers are debating whether adaptations improve the source material or drag it out with filler and slow episodes.",
+      "viewpoints": [
+        {"side": "Manga readers", "take": "The manga moves faster and keeps the author's original pacing and art."},
+        {"side": "Anime viewers", "take": "Animation, music, and voice acting can elevate scenes beyond the page."}
+      ],
+      "tags": ["pacing", "adaptation", "manga vs anime"],
+      "coffeekat_angle": "Judge both by how well they pair with a dark roast."
+    }
+  ]
+}
